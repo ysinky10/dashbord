@@ -1,0 +1,131 @@
+.d-flex {
+    display: flex;
+}
+
+.main-head {
+    font-size: 25px;
+    font-weight: 800;
+    padding: 10px 0;
+   
+}
+
+.main-head+p {
+    color: var(--rmadiy-);
+    font-weight: normal;
+   
+  
+}
+
+.align-center {
+    align-items: center;
+}
+
+.just-center {
+    justify-content: center;
+}
+
+.just-betwin {
+    justify-content: space-between;
+}
+
+
+.relative {
+    position: relative;
+}
+
+/* ccccccccccooooolor */
+.bg-blue {
+    background-color: rgb(40, 40, 235);
+
+}
+.c-red{
+    color:rgb(240, 66, 66);
+}
+
+.bg-yloo {
+    background-color: rgb(255, 170, 0);
+}
+
+.bg-red {
+    background-color: rgb(240, 66, 66);
+}
+
+.bg-green {
+    background-color: rgb(85, 255, 85);
+}
+
+.bg-rmady {
+    background-color: var(--anther-white);
+}
+
+.bg-black {
+    background-color: black;
+}
+
+.bg-white {
+    background-color: white;
+
+}
+
+.btn {
+    display: block;
+    /* margin-left: auto; */
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 15px;
+    width: fit-content;
+}
+
+.c-black {
+    color: black;
+}
+
+.c-white {
+    color: white;
+
+}
+
+/* mmmmmargiin paddddddddddding */
+.p-20 {
+    padding: 20px;
+}
+
+.p-10 {
+    padding: 10px;
+}
+
+.m-20 {
+    margin: 20px;
+}
+
+.mb-10 {
+    margin-top: 10px;
+}
+
+.mt-0 {
+    margin-top: 0;
+}
+
+/* text text text v text text texttexttexttexttexttexttexttexttexttexttexttexttexttext*/
+.bor-red {
+    border-radius: 6px;
+}
+
+.text-c {
+    text-align: center;
+}
+
+.fs-14 {
+    font-size: 14px;
+
+}
+
+.fs-20 {
+    font-size: 20px;
+}
+
+@media (max-width:767px) {
+    .mobaile {
+        display: none;
+    }
+}
